@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramprasad M — Biomedical Engineering Researcher</title>
+<meta name="description" content="Portfolio of Ramprasad M — Biomedical Engineering researcher at IIT Madras working on wearable sensing, biosignal processing and machine learning.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="noise-overlay"></div>
+
+<canvas id="particles"></canvas>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">RM</span>
+      <span class="brand-name">Ramprasad M<span class="accent">.</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#publications" class="nav-link">Publications</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="assets/Ramprasad_M_Resume.pdf" target="_blank" class="btn btn-ghost nav-cta">Resume</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-glow"></div>
+  <div class="container hero-inner">
+    <div class="reveal hero-avatar-wrap">
+      <img src="assets/images/ramprasad-profile.jpg" alt="Ramprasad M" class="hero-avatar">
+    </div>
+    <p class="reveal eyebrow mono">// biomedical engineering &mdash; signal processing &amp; image processing &mdash; AI/ML  </p>
+    <h1 class="reveal hero-title">
+      Hi, I'm <span class="text-gradient">Ramprasad M</span>
+    </h1>
+    <h2 class="reveal hero-role mono">
+      <span id="typed"></span><span class="cursor">|</span>
+    </h2>
+    <p class="reveal hero-summary">
+      Biomedical engineer with an M.Tech from IIT Madras, building sensor-driven diagnostic
+      and rehabilitation systems - from wearable bubble-sensing blood pressure monitors to
+      EMG fatigue models. Now designing tactile grasper sensors at IITM Pravartak, turning
+      complex physiological signals into clinically useful insight.
+    </p>
+    <div class="reveal hero-actions">
+      <a href="assets/Ramprasad_M_Resume.pdf" target="_blank" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download Resume
+      </a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+    <div class="reveal hero-socials">
+      <a href="mailto:ramprasaddk05@gmail.com" class="social-icon" aria-label="Email" title="Email">
+        <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="https://linkedin.com/in/ramprasad-muthurajan" target="_blank" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 0 1 4 0V17M11 12.5V17" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+      </a>
+      <a href="https://github.com/RamprasadMuthurajan" target="_blank" class="social-icon" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.9-1.3 2.75-1.03 2.75-1.03.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span class="scroll-cue-dot"></span>
+  </a>
+</section>
+
+<main>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="section-tag reveal mono">01 · About</p>
+    <h2 class="section-title reveal">Who I am</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm <strong>Ramprasad M</strong>, a biomedical engineer with an M.Tech from
+          <strong>IIT Madras</strong>, working at the intersection of physiological sensing,
+          <strong>signal and image processing</strong>, and machine learning. My work focuses
+          on turning complex, real-world biosignals into reliable, usable insight — spanning
+          continuous blood pressure monitoring, EMG-based muscle fatigue analysis, non-invasive
+          glucose sensing, and haptic feedback systems.
+        </p>
+        <p>
+          I approach problems across the full stack: designing and prototyping sensors,
+          engineering the data pipelines behind them, and building the models that make sense
+          of the signals. Alongside this, I'm actively expanding into
+          <strong>large language models and agentic AI</strong> — working with LangChain,
+          LangGraph, RAG, and Guardrails — because I believe the next generation of healthcare
+          tools will come from pairing physical sensing with intelligent, autonomous software.
+        </p>
+        <p>
+          Backed by a strong academic foundation and an All India Rank 8 in GATE Biomedical
+          Engineering, I care most about building technology that is accurate, affordable, and
+          genuinely accessible to the people who need it.
+        </p>
+      </div>
+      <div class="stat-grid reveal">
+        <div class="stat-card">
+          <span class="stat-value">9.22</span>
+          <span class="stat-label">CGPA · M.Tech, IIT Madras</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">9.43</span>
+          <span class="stat-label">CGPA · B.E, JCE</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">AIR 8</span>
+          <span class="stat-label">GATE BME 2024</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">3×</span>
+          <span class="stat-label">Rank 1, B.E cohort</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="section" id="education">
+  <div class="container">
+    <p class="section-tag reveal mono">02 · Education</p>
+    <h2 class="section-title reveal">Academic timeline</h2>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date mono">Jul 2024 — May 2026</span>
+          <h3>Master of Technology, Biomedical Engineering</h3>
+          <div class="timeline-org-row">
+            <img class="timeline-logo" src="assets/images/logos/iit-madras.png" alt="IIT Madras logo" loading="lazy">
+            <p class="timeline-org">Indian Institute of Technology Madras</p>
+          </div>
+          <p class="timeline-meta">CGPA: 9.22</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date mono">Jul 2020 — Apr 2024</span>
+          <h3>Bachelor of Engineering, Biomedical Engineering</h3>
+          <div class="timeline-org-row">
+            <img class="timeline-logo" src="assets/images/logos/jce-chennai.png" alt="Jerusalem College of Engineering logo" loading="lazy">
+            <p class="timeline-org">Jerusalem College of Engineering, Chennai</p>
+          </div>
+          <p class="timeline-meta">CGPA: 9.43 &nbsp;·&nbsp; 1st Rank, 3 consecutive years</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <p class="section-tag reveal mono">03 · Research Experience</p>
+    <h2 class="section-title reveal">Where I've worked</h2>
+
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Technical Engineer — Design of Tactile Grasper Sensors</h3>
+          <div class="timeline-org-row">
+            <img class="timeline-logo contain-logo" src="assets/images/logos/iitm-pravartak.png" alt="IITM Pravartak Technologies Foundation logo" loading="lazy">
+            <p class="exp-org">IITM Pravartak Technologies Foundation</p>
+          </div>
+        </div>
+        <span class="exp-date mono">Jun 2026 — Present</span>
+      </div>
+      <p class="exp-role">Embedded Systems &amp; Haptics</p>
+      <ul class="exp-list">
+        <li>Designing a tactile grasper system for real-time force and touch sensing,
+          integrating sensor feedback for precise grasp control.</li>
+        <li>Developing the sensing and actuation pipeline to enable haptic feedback for
+          teleoperated and assistive applications.</li>
+        <li>Working with a multi-bubble visual tactile sensor (bTac Sensor) fixed on a 1-DOF
+          robotic gripper, mounted on a UR3 robot, for grasping and manipulation experiments.</li>
+        <li>Performed experimentation and data collection across objects of varying dimensions
+          and shapes, capturing shear (slip) and normal (grasping) force interactions.</li>
+        <li>Formulated novel slip metrics from the collected tactile data to characterise and
+          detect slipping behaviour during grasp.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Tactile Sensing</span><span class="tag">Embedded Systems</span><span class="tag">Haptics</span><span class="tag">UR3 Robot</span><span class="tag">Slip Detection</span>
+      </div>
+    </div>
+
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Research Intern — Continuous Glucose Monitoring Using a Visual Tactile Sensor</h3>
+          <p class="exp-org">SenzR Technologies Pvt Ltd</p>
+        </div>
+        <span class="exp-date mono">Mar 2026 — May 2026</span>
+      </div>
+      <ul class="exp-list">
+        <li>Developed an approach for continuous glucose monitoring using a visual tactile
+          sensor, capturing tactile deformation signals for non-invasive estimation.</li>
+        <li>Processed and analysed sensor data to correlate tactile response patterns with
+          glucose-related physiological characteristics.</li>
+        <li>Part of the data collection team for the 3-Bubble visual tactile sensor and
+          Augmented PPG study, collecting physiological data across 200 subjects.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Sensors</span><span class="tag">Computer Vision</span><span class="tag">Signal Processing</span><span class="tag">Data Collection</span>
+      </div>
+    </div>
+
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>M.Tech Project — Continuous Blood Pressure Monitoring</h3>
+          <div class="timeline-org-row">
+            <img class="timeline-logo" src="assets/images/logos/iit-madras.png" alt="IIT Madras logo" loading="lazy">
+            <p class="exp-org">Indian Institute of Technology Madras</p>
+          </div>
+        </div>
+        <span class="exp-date mono">Jan 2026 — May 2026</span>
+      </div>
+      <p class="exp-role">Isometric Bubble Sensing Approach for Blood Pressure Classification</p>
+      <ul class="exp-list">
+        <li>Built on the Subblescope wrist sensor, capturing bubble deformation motion patterns
+          corresponding to hemodynamic characteristics of blood pressure, extracting the pulsating
+          bubble's boundary contour from each video frame.</li>
+        <li>Extracted and statistically validated area-based morphological features from the
+          fitted circle contour, confirming their correlation to hemodynamic characteristics.</li>
+        <li>Developed binary classification models for systolic, diastolic, and mean arterial
+          pressure using validated contour and area-based time-series features, achieving
+          optimised performance metrics.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Computer Vision</span><span class="tag">Signal Processing</span><span class="tag">Binary Classification</span>
+      </div>
+
+      <a href="assets/reports/Ramprasad_M_MTech_Poster.pdf" target="_blank" class="poster-link">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/><path d="M14 2v6h6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
+        View Project Poster ↗
+      </a>
+
+      <div class="exp-gallery">
+        <div class="exp-gallery-item large video-hero">
+          <div class="project-media video-slot" data-video="assets/videos/subblescope-bp-monitoring.mp4">
+            <video muted loop playsinline preload="none" poster="">
+              <source src="assets/videos/subblescope-bp-monitoring.mp4" type="video/mp4">
+            </video>
+            <div class="media-fallback illustration" aria-hidden="true">
+              <svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="skinGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#1c2733"/>
+                    <stop offset="100%" stop-color="#111925"/>
+                  </linearGradient>
+                  <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#34d399"/>
+                    <stop offset="100%" stop-color="#0ea56f"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- hand + wrist + forearm silhouette, angled diagonally across the frame -->
+                <g class="pulse-hand" transform="translate(228,86) rotate(45) scale(0.92)">
+                  <!-- forearm, wrist and palm as one continuous tapered silhouette -->
+                  <path d="M -34,270 C -32,220 -30,170 -29,140 C -28,120 -42,112 -40,100 C -39,60 -40,30 -40,8
+                           L 40,8 C 40,30 39,60 40,100 C 42,112 28,120 29,140 C 30,170 32,220 34,270 Z"
+                    fill="url(#skinGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                  <!-- thumb, tapered -->
+                  <g transform="translate(-38,44) rotate(-35)">
+                    <path d="M -10,0 C -10,-10.8 -8,-26 -7,-32 Q 0,-38 7,-32 C 8,-26 10,-10.8 10,0 Z"
+                      fill="url(#skinGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                  </g>
+                  <!-- fingers, tapered with rounded tips -->
+                  <path d="M -31.5,8 C -31.5,-5.8 -31,-28 -29,-34 Q -23,-40 -17,-34 C -15,-28 -14.5,-5.8 -14.5,8 Z"
+                    fill="url(#skinGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                  <path d="M -10.5,8 C -10.5,-11.2 -9,-46 -7.5,-52 Q -1,-58 6.5,-52 C 8,-46 8.5,-11.2 8.5,8 Z"
+                    fill="url(#skinGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                  <path d="M 12.5,8 C 12.5,-7.6 14,-34 15,-40 Q 21,-46 27,-40 C 28,-34 29.5,-7.6 29.5,8 Z"
+                    fill="url(#skinGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                  <path d="M 33,8 C 33,-1.6 34,-14 35,-20 Q 40,-26 45,-20 C 46,-14 47,-1.6 47,8 Z"
+                    fill="url(#skinGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+                  <!-- soft knuckle creases -->
+                  <path d="M -30,5 Q -23,9 -16,5" stroke="rgba(255,255,255,0.07)" stroke-width="1" fill="none"/>
+                  <path d="M -9,5 Q -1,10 7,5" stroke="rgba(255,255,255,0.07)" stroke-width="1" fill="none"/>
+                  <path d="M 14,5 Q 21,9 28,5" stroke="rgba(255,255,255,0.07)" stroke-width="1" fill="none"/>
+                  <path d="M 34,5 Q 40,8 46,5" stroke="rgba(255,255,255,0.07)" stroke-width="1" fill="none"/>
+
+                  <!-- pulse rings radiating from the sensing point on the wrist -->
+                  <g transform="translate(0,116)">
+                    <circle r="10" fill="none" stroke="#34d399" stroke-width="2">
+                      <animate attributeName="r" values="10;62" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                      <animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle r="10" fill="none" stroke="#34d399" stroke-width="2">
+                      <animate attributeName="r" values="10;62" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+                      <animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle r="10" fill="none" stroke="#34d399" stroke-width="2">
+                      <animate attributeName="r" values="10;62" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+                      <animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+                    </circle>
+                  </g>
+
+                  <!-- Subblescope sensor housing worn on the wrist -->
+                  <g transform="translate(0,116)">
+                    <rect x="-22" y="-34" width="44" height="68" rx="11" fill="#0a0e14" stroke="#34d399" stroke-opacity="0.85" stroke-width="2">
+                      <animate attributeName="stroke-opacity" values="0.85;0.4;0.85" dur="2.4s" repeatCount="indefinite"/>
+                    </rect>
+                    <circle cx="0" cy="-15" r="7.5" fill="none" stroke="#34d399" stroke-width="1.6">
+                      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="0" cy="0" r="7.5" fill="none" stroke="#34d399" stroke-width="1.6">
+                      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="0" cy="15" r="7.5" fill="none" stroke="#34d399" stroke-width="1.6">
+                      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+                    </circle>
+                  </g>
+                </g>
+
+                <!-- live PPG-shaped pulse waveform: sharp systolic upstroke, rounded peak, dicrotic notch, diastolic decay -->
+                <path class="pulse-wave" fill="none" stroke="url(#waveGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                  d="M10,248 C18,243 25,208 42,202 C50,198 56,216 62,222 C66,226 68,232 72,230 C76,227 78,223 82,225 C95,232 107,244 125,248
+                     C133,243 140,208 157,202 C165,198 171,216 177,222 C181,226 183,232 187,230 C191,227 193,223 197,225 C210,232 222,244 240,248
+                     C248,243 255,208 272,202 C280,198 286,216 292,222 C296,226 298,232 302,230 C306,227 308,223 312,225 C325,232 337,244 355,248
+                     C363,243 370,208 387,202 C395,198 401,216 407,222 C411,226 413,232 417,230 C421,227 423,223 427,225 C440,232 452,244 470,248"/>
+              </svg>
+            </div>
+            <button class="play-btn" aria-label="Play sensor demo video">
+              <svg viewBox="0 0 24 24"><polygon points="9,7 18,12 9,17" fill="currentColor"/></svg>
+            </button>
+          </div>
+          <div class="exp-gallery-caption">Worn on the wrist — sensing each pulse like a fingertip would</div>
+        </div>
+        <div class="exp-gallery-item wide chart" data-lightbox="assets/images/bubble-signal-waveform.png" data-lightbox-type="image" data-caption="Bubble-area pulse waveform — systolic peaks and diastolic troughs">
+          <img src="assets/images/bubble-signal-waveform.png" alt="PPG-like proximal bubble area signal with systolic peaks and diastolic troughs marked">
+          <div class="exp-gallery-caption mono">Bubble-area pulse waveform</div>
+          <span class="exp-gallery-zoom"><svg viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+        </div>
+        <div class="exp-gallery-item wide chart" data-lightbox="assets/images/hr-correlation.png" data-lightbox-type="image" data-caption="Heart rate correlation: Subblescope vs reference, r = 0.832">
+          <img src="assets/images/hr-correlation.png" alt="Scatter plot correlating Subblescope-estimated heart rate with reference heart rate, r = 0.832">
+          <div class="exp-gallery-caption mono">HR correlation, r = 0.832</div>
+          <span class="exp-gallery-zoom"><svg viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Research Intern — Hybrid Temporal Framework for EMG Fatigue Analysis</h3>
+          <div class="timeline-org-row">
+            <img class="timeline-logo" src="assets/images/logos/ncue-taiwan.png" alt="National Changhua University of Education logo" loading="lazy">
+            <p class="exp-org">National Changhua University of Education, Taiwan</p>
+          </div>
+        </div>
+        <span class="exp-date mono">Jul 2025 — Dec 2025</span>
+      </div>
+      <p class="exp-role">1D &amp; 2D EMG Muscle Fatigue Analysis</p>
+      <ul class="exp-list">
+        <li>Developed a 1D Temporal Convolutional Network with Multi-Head Self-Attention to
+          classify muscle fatigue from sequential EMG signals, capturing long-range temporal
+          dependencies with dynamic attention.</li>
+        <li>Designed a hybrid ResNet50 + adaptive 2D TCN model for EMG scalogram analysis, fusing
+          spatial features with their temporal evolution for robust fatigue detection.</li>
+        <li>Employed adaptive gating and time/frequency encoding channels to improve
+          interpretability and detect transitions in muscle fatigue states.</li>
+        <li>Collected real-world EMG data directly from patients at Changhua Christian Hospital,
+          working alongside clinical staff to acquire sensor recordings under supervised
+          conditions.</li>
+        <li>Presented research at the 30th International Conference on Technologies and
+          Applications of Artificial Intelligence (TAAI 2025) in Taipei, Taiwan.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">TCN</span><span class="tag">Self-Attention</span><span class="tag">ResNet50</span><span class="tag">EMG</span><span class="tag">Clinical Data Collection</span>
+      </div>
+
+      <div class="exp-gallery exp-gallery-duo">
+        <div class="exp-gallery-item duo" data-lightbox="assets/images/taiwan/internship-certificate.jpeg" data-lightbox-type="image" data-caption="Certificate of Internship, Artificial Intelligence Applications Lab, National Changhua University of Education, Taiwan">
+          <img src="assets/images/taiwan/internship-certificate.jpeg" alt="Certificate of Internship from the Artificial Intelligence Applications Lab, National Changhua University of Education, Taiwan">
+          <div class="exp-gallery-caption mono">Certificate of Internship</div>
+          <span class="exp-gallery-zoom"><svg viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+        </div>
+        <div class="exp-gallery-item duo" data-lightbox="assets/images/taiwan/final-presentation.jpeg" data-lightbox-type="image" data-caption="Final presentation, National Changhua University of Education, Taiwan">
+          <img src="assets/images/taiwan/final-presentation.jpeg" alt="Ramprasad presenting the Hybrid Temporal Deep Learning Framework for EMG Muscle Fatigue Analysis at National Changhua University of Education, Taiwan">
+          <div class="exp-gallery-caption mono">Final presentation, NCUE Taiwan</div>
+          <span class="exp-gallery-zoom"><svg viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Intern — Smart Chatbot Interaction in Virtual Reality</h3>
+          <div class="timeline-org-row">
+            <img class="timeline-logo" src="assets/images/logos/au-kbc.png" alt="AU-KBC Research Centre, Anna University logo" loading="lazy">
+            <p class="exp-org">AU–KBC Research Centre, Madras Institute of Technology</p>
+          </div>
+        </div>
+        <span class="exp-date mono">Dec 2024 — Jan 2025</span>
+      </div>
+      <ul class="exp-list">
+        <li>Developed an AI-powered chatbot integrated into a VR environment using Google
+          Cardboard and Unity, supporting voice (ASR) and virtual-keypad input.</li>
+        <li>Hosted the chatbot model on a server integrated with Unity for real-time
+          communication between the VR application and the AI model.</li>
+        <li>Implemented a Flask API for query processing and speech-to-text handling, optimizing
+          response rendering within the VR interface.</li>
+      </ul>
+      <div class="tag-row">
+        <span class="tag">Unity</span><span class="tag">Flask</span><span class="tag">ASR</span><span class="tag">VR</span>
+      </div>
+    </div>
+
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>Equipment Internships</h3>
+          <p class="exp-org">Prashant Hospital &amp; Deepam Hospital, Chennai</p>
+        </div>
+        <span class="exp-date mono">Feb 2022 — Aug 2022</span>
+      </div>
+      <ul class="exp-list">
+        <li>Enhanced understanding of biomedical equipment operation, maintenance, and
+          optimization on the hospital floor.</li>
+        <li>Collaborated with technical teams to ensure seamless equipment functionality.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PUBLICATIONS ===== -->
+<section class="section" id="publications">
+  <div class="container">
+    <p class="section-tag reveal mono">04 · Publications</p>
+    <h2 class="section-title reveal">Publications</h2>
+    <div class="exp-card reveal">
+      <div class="exp-head">
+        <div>
+          <h3>A Preliminary Analysis of Muscle Activity Monitoring in Elderly Patients Using Low-Cost sEMG Sensors</h3>
+          <p class="exp-org">30th Intl. Conference on Technologies &amp; Applications of Artificial Intelligence (TAAI 2025), National Taiwan Normal University (NTNU), Heping Campus-II</p>
+        </div>
+        <span class="exp-date mono">TAAI 2025</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag">sEMG</span><span class="tag">Elderly Care</span><span class="tag">Conference Paper</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="section-tag reveal mono">05 · Projects</p>
+    <h2 class="section-title reveal">Academic &amp; course projects</h2>
+    <p class="section-sub reveal">A selection of independent and coursework projects spanning
+      embedded sensing, robotics, and time-series analysis. Demo media slots below are ready for
+      video walkthroughs — drop an .mp4 into <code>assets/videos/</code> and update the source.</p>
+
+    <div class="project-grid">
+
+      <article class="project-card reveal featured">
+        <div class="project-media video-slot" data-video="assets/videos/telehaptics.mp4">
+          <video muted loop playsinline preload="none" poster="">
+            <source src="assets/videos/telehaptics.mp4" type="video/mp4">
+          </video>
+          <div class="media-fallback illustration" aria-hidden="true">
+            <svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="teleWave" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#34d399"/>
+                  <stop offset="100%" stop-color="#0ea56f"/>
+                </linearGradient>
+              </defs>
+
+              <!-- transmission path -->
+              <line x1="146" y1="164" x2="330" y2="164" stroke="rgba(52,211,153,0.22)" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+
+              <!-- traveling pulse: leaves the sender as a single bubble, blooms into 3 as it arrives -->
+              <circle class="tele-dot" r="5.5" fill="#34d399">
+                <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.3 0 0.15 1;0 0 1 1" path="M146,164 L370,148"/>
+                <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.44;0.52;1" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                <animate attributeName="fill" values="#34d399;#34d399;#0ea56f" keyTimes="0;0.42;0.5" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+              </circle>
+              <circle class="tele-dot" r="5.5" fill="#34d399">
+                <animateMotion dur="2.4s" begin="0.06s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.3 0 0.15 1;0 0 1 1" path="M146,164 L370,164"/>
+                <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.44;0.52;1" dur="2.4s" begin="0.06s" repeatCount="indefinite"/>
+                <animate attributeName="fill" values="#34d399;#34d399;#0ea56f" keyTimes="0;0.42;0.5" dur="2.4s" begin="0.06s" repeatCount="indefinite"/>
+              </circle>
+              <circle class="tele-dot" r="5.5" fill="#34d399">
+                <animateMotion dur="2.4s" begin="0.12s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.3 0 0.15 1;0 0 1 1" path="M146,164 L370,180"/>
+                <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.44;0.52;1" dur="2.4s" begin="0.12s" repeatCount="indefinite"/>
+                <animate attributeName="fill" values="#34d399;#34d399;#0ea56f" keyTimes="0;0.42;0.5" dur="2.4s" begin="0.12s" repeatCount="indefinite"/>
+              </circle>
+
+              <!-- sender node: single-bubble Subblescope -->
+              <g class="tele-node" transform="translate(110,164)">
+                <circle r="9" fill="none" stroke="#34d399" stroke-width="2">
+                  <animate attributeName="r" values="9;42" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                </circle>
+                <rect x="-22" y="-22" width="44" height="44" rx="14" fill="#0a0e0c" stroke="#34d399" stroke-opacity="0.85" stroke-width="2">
+                  <animate attributeName="stroke-opacity" values="0.85;0.4;0.85" dur="2.4s" repeatCount="indefinite"/>
+                </rect>
+                <circle cx="0" cy="0" r="12" fill="none" stroke="#34d399" stroke-width="1.8">
+                  <animate attributeName="r" values="9;12.5;9" dur="2.4s" repeatCount="indefinite"/>
+                </circle>
+              </g>
+              <text x="110" y="228" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="1" fill="rgba(237,242,239,0.5)">SUBBLESCOPE — SENSE</text>
+
+              <!-- receiver node: actuator + Subblescope, 3-bubble pulse arriving and reproduced -->
+              <g class="tele-node" transform="translate(370,164)">
+                <circle r="9" fill="none" stroke="#0ea56f" stroke-width="2">
+                  <animate attributeName="r" values="9;46" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.75;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+                </circle>
+                <circle r="9" fill="none" stroke="#0ea56f" stroke-width="2">
+                  <animate attributeName="r" values="9;46" dur="2.4s" begin="2.0s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.75;0" dur="2.4s" begin="2.0s" repeatCount="indefinite"/>
+                </circle>
+                <rect x="-10" y="-46" width="20" height="14" rx="4" fill="#0a0e0c" stroke="#0ea56f" stroke-opacity="0.85" stroke-width="2"/>
+                <rect x="-24" y="-34" width="48" height="68" rx="12" fill="#0a0e0c" stroke="#0ea56f" stroke-opacity="0.85" stroke-width="2"/>
+                <circle cx="0" cy="-16" r="8" fill="none" stroke="#0ea56f" stroke-width="1.6">
+                  <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="0" cy="0" r="8" fill="none" stroke="#0ea56f" stroke-width="1.6">
+                  <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" begin="1.26s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="0" cy="16" r="8" fill="none" stroke="#0ea56f" stroke-width="1.6">
+                  <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" begin="1.32s" repeatCount="indefinite"/>
+                </circle>
+              </g>
+              <text x="370" y="228" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="1" fill="rgba(237,242,239,0.5)">ACTUATOR — REPRODUCE</text>
+            </svg>
+          </div>
+          <button class="play-btn" aria-label="Play demo video">
+            <svg viewBox="0 0 24 24"><polygon points="9,7 18,12 9,17" fill="currentColor"/></svg>
+          </button>
+        </div>
+        <div class="project-body">
+          <span class="project-date mono">Jan 2026 — May 2026</span>
+          <h3>Real-Time Arterial Pulse Telehaptics via a Single-Bubble Subblescope with Sensor–Actuator System</h3>
+          <p>A telehaptic pulse sensing and reproduction framework: a subject-side Subblescope
+            senses arterial pulse deformation, converts it into digital actuator commands, and
+            drives a voice-coil-based pressure sensor–actuator system to reproduce the pulse
+            remotely — validated across a 70-subject MAP/SBP/DBP classification study.</p>
+          <div class="tag-row">
+            <span class="stat-chip">70 subjects</span><span class="stat-chip">HR r = 0.832</span><span class="stat-chip">80% MAP accuracy (MLP)</span>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Telehaptics</span><span class="tag">EVM</span><span class="tag">Sensor–Actuator</span><span class="tag">MLP</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24"><path d="M6 12h2v6a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-6h2" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12V8a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <span class="project-date mono">Jul 2023 — Apr 2024</span>
+        <h3>Hand Glove for Assessing Rehabilitation Therapies</h3>
+        <p>Sensor-based smart glove tracking finger flexion, wrist movement, and grip strength
+          in real time for paralysis rehabilitation, feeding personalized treatment plans and
+          patient biofeedback.</p>
+        <div class="tag-row">
+          <span class="tag">Embedded Sensors</span><span class="tag">Rehabilitation</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M5 20c0-3.9 3.1-6 7-6s7 2.1 7 6" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/><path d="M3 9l2 2M21 9l-2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <span class="project-date mono">Mar 2022 — Aug 2022</span>
+        <h3>Fumigation Robot</h3>
+        <p>Autonomous fumigation robot using an ultrasonic nebulizer and ultrasonic sensors to
+          enhance hospital hygiene and reduce infection risk during pandemics.</p>
+        <div class="tag-row"><span class="tag">Robotics</span><span class="tag">Embedded</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 9-9" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 7h7v7" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <span class="project-date mono">Aug — Nov 2024</span>
+        <h3>Time Series Forecasting of Eye Tracking Data</h3>
+        <p>Framework analyzing EOG signals using AR, MA, ARMA, ARIMA, SARIMAX and Welch PSD to
+          capture trends and seasonal patterns for assistive-tech and HCI applications.</p>
+        <div class="tag-row"><span class="tag">ARIMA</span><span class="tag">SARIMAX</span><span class="tag">EOG</span></div>
+        <a href="assets/reports/Ramprasad_M_TimeSeries_Forecasting_Report.pdf" target="_blank" class="poster-link">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/><path d="M14 2v6h6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
+          View Report ↗
+        </a>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <span class="project-date mono">Aug — Nov 2024</span>
+        <h3>IMU-Based Neck Rehabilitation &amp; Posture Detection</h3>
+        <p>Wearable device with an MPU6050 IMU for real-time neck posture monitoring, giving
+          users instant angle feedback to support rehabilitation and healthier posture habits.</p>
+        <div class="tag-row"><span class="tag">IMU</span><span class="tag">Wearables</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 15c3-6 6 6 9-6s6 9 9 3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <span class="project-date mono">Aug — Nov 2024</span>
+        <h3>Cubic Spline Fitting for Protein Adsorption Analysis</h3>
+        <p>Cubic spline fitting applied to quartz-crystal microbalance data to analyze protein
+          adsorption behaviour with high precision and improved data interpretation.</p>
+        <div class="tag-row"><span class="tag">Numerical Methods</span><span class="tag">MATLAB</span></div>
+        <a href="assets/reports/Ramprasad_M_CubicSpline_StabilityAnalysis_Report.pdf" target="_blank" class="poster-link">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/><path d="M14 2v6h6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
+          View Report ↗
+        </a>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20v3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <span class="project-date mono">Aug — Nov 2024</span>
+        <h3>Stability Analysis of a Non-Linear Chemical Reactor Model</h3>
+        <p>Numerical stability analysis of a non-linear reactor model, evaluating dynamic
+          behaviour and equilibrium sensitivity under varying operating conditions.</p>
+        <div class="tag-row"><span class="tag">Control Systems</span><span class="tag">Numerical Methods</span></div>
+        <a href="assets/reports/Ramprasad_M_CubicSpline_StabilityAnalysis_Report.pdf" target="_blank" class="poster-link">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/><path d="M14 2v6h6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>
+          View Report ↗
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <p class="section-tag reveal mono">06 · Skills</p>
+    <h2 class="section-title reveal">Toolbox</h2>
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3 class="mono">Programming Languages</h3>
+        <div class="chip-row">
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/python/e8edf2" alt="Python" loading="lazy"></span>
+            Python
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/cplusplus/e8edf2" alt="C++" loading="lazy"></span>
+            C++
+          </span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="mono">Software</h3>
+        <div class="chip-row">
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/unity/e8edf2" alt="Unity" loading="lazy"></span>
+            Unity
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon skill-icon-fallback mono">M</span>
+            MATLAB
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/labview/e8edf2" alt="LabVIEW" loading="lazy"></span>
+            LabVIEW
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/kicad/e8edf2" alt="KiCad" loading="lazy"></span>
+            KiCAD
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon skill-icon-fallback mono">AD</span>
+            Altium Designer
+          </span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="mono">ML &amp; Statistical Libraries</h3>
+        <div class="chip-row">
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/pytorch/e8edf2" alt="PyTorch" loading="lazy"></span>
+            PyTorch
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/tensorflow/e8edf2" alt="TensorFlow" loading="lazy"></span>
+            TensorFlow
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/scikitlearn/e8edf2" alt="Scikit-learn" loading="lazy"></span>
+            Scikit-learn
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon skill-icon-fallback mono">sm</span>
+            Statsmodels
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/scipy/e8edf2" alt="SciPy" loading="lazy"></span>
+            SciPy
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/pandas/e8edf2" alt="Pandas" loading="lazy"></span>
+            Pandas
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/numpy/e8edf2" alt="NumPy" loading="lazy"></span>
+            NumPy
+          </span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="mono">GUI &amp; Database</h3>
+        <div class="chip-row">
+          <span class="skill-chip">
+            <span class="skill-icon skill-icon-fallback mono">tk</span>
+            Tkinter
+          </span>
+          <span class="skill-chip">
+            <span class="skill-icon"><img src="https://cdn.simpleicons.org/postgresql/e8edf2" alt="PostgreSQL" loading="lazy"></span>
+            SQL (PostgreSQL)
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACHIEVEMENTS ===== -->
+<section class="section" id="achievements">
+  <div class="container">
+    <p class="section-tag reveal mono">07 · Achievements</p>
+    <h2 class="section-title reveal">Recognition</h2>
+    <div class="achv-grid">
+      <div class="achv-card reveal">
+        <span class="achv-num text-gradient mono">AIR 8</span>
+        <p>Secured <strong>All India Rank 8</strong> in GATE (Graduate Aptitude Test in
+          Engineering) for Biomedical Engineering, 2024.</p>
+      </div>
+      <div class="achv-card reveal">
+        <span class="achv-num text-gradient mono">3×</span>
+        <p>Achieved academic excellence, securing <strong>1st position</strong> for three
+          consecutive years (2020-21, 2021-22, 2023-24).</p>
+      </div>
+      <div class="achv-card reveal">
+        <span class="achv-num text-gradient mono">IIT-PALS</span>
+        <p>Participated in the project conference conducted by <strong>IIT-PALS</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section section-contact" id="contact">
+  <div class="container">
+    <p class="section-tag reveal mono">08 · Contact</p>
+    <h2 class="section-title reveal">Let's build something</h2>
+    <p class="section-sub reveal">Open to research collaborations, internships, and roles at the
+      intersection of biomedical signal processing and machine learning.</p>
+    <div class="contact-grid reveal">
+      <a href="mailto:ramprasaddk05@gmail.com" class="contact-card">
+        <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <span class="contact-label mono">Email</span>
+          <span class="contact-value">ramprasaddk05@gmail.com</span>
+        </div>
+      </a>
+      <a href="https://linkedin.com/in/ramprasad-muthurajan" target="_blank" class="contact-card">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 0 1 4 0V17M11 12.5V17" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        <div>
+          <span class="contact-label mono">LinkedIn</span>
+          <span class="contact-value">ramprasad-muthurajan</span>
+        </div>
+      </a>
+      <a href="https://github.com/RamprasadMuthurajan" target="_blank" class="contact-card">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.9-1.3 2.75-1.03 2.75-1.03.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linejoin="round"/></svg>
+        <div>
+          <span class="contact-label mono">GitHub</span>
+          <span class="contact-value">RamprasadMuthurajan</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <div class="lightbox-content" id="lightboxContent"></div>
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Ramprasad M. Built with HTML, CSS &amp; JS.</span>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
